@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captivity - HTML Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div class="hud__item">
+          <strong>Player HP</strong>
+          <div class="bar"><div id="playerHealthBar" class="bar__fill"></div></div>
+          <span id="playerHealthText">100 / 100</span>
+        </div>
+        <div class="hud__item">
+          <strong>Abby HP</strong>
+          <div class="bar"><div id="abbyHealthBar" class="bar__fill abby"></div></div>
+          <span id="abbyHealthText">100 / 100</span>
+        </div>
+        <div class="hud__item hud__item--right">
+          <strong>Score</strong>
+          <span id="scoreText">0</span>
+          <small>Arrows/WASD move • Space attack • E pickup</small>
+        </div>
+      </header>
+
+      <canvas id="game" width="1000" height="560" aria-label="Captivity game clone"></canvas>
+
+      <footer class="footer">
+        <p>
+          Inspired by the provided C# game code: actors with health, acceleration, knockback,
+          pickups, and Abby AI behavior.
+        </p>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
